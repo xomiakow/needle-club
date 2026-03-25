@@ -1,0 +1,193 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Back to Black",
+      "artist": "Amy Winehouse",
+      "genre": "Соул",
+      "format": "EP",
+      "year": 2006,
+      "condition": "G (3)",
+      "price": 1990,
+      "image": "/images/back_to_black.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Nevermind",
+      "artist": "Nirvana",
+      "genre": "Рок",
+      "format": "LP",
+      "year": 1991,
+      "condition": "M (5+)",
+      "price": 3100,
+      "image": "/images/nevermind.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Rumours",
+      "artist": "Fleetwood Mac",
+      "genre": "Рок",
+      "format": "LP",
+      "year": 1977,
+      "condition": "F (2)",
+      "price": 1750,
+      "image": "/images/rumours.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Kind of Blue",
+      "artist": "Miles Davis",
+      "genre": "Джаз",
+      "format": "LP",
+      "year": 1959,
+      "condition": "VG (4)",
+      "price": 2190,
+      "image": "/images/kind_of_blue.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Random Access Memories",
+      "artist": "Daft Punk",
+      "genre": "Электронная",
+      "format": "LP",
+      "year": 2013,
+      "condition": "M (5+)",
+      "price": 2890,
+      "image": "/images/random_access_memories.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Discovery",
+      "artist": "Daft Punk",
+      "genre": "Электронная",
+      "format": "LP",
+      "year": 2001,
+      "condition": "M (5+)",
+      "price": 2590,
+      "image": "/images/discovery.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Blue Train",
+      "artist": "John Coltrane",
+      "genre": "Джаз",
+      "format": "LP",
+      "year": 1957,
+      "condition": "EX (5)",
+      "price": 2290,
+      "image": "/images/blue_train.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Abbey Road",
+      "artist": "The Beatles",
+      "genre": "Рок",
+      "format": "LP",
+      "year": 1969,
+      "condition": "VG (4)",
+      "price": 2490,
+      "image": "/images/abbey_road.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Bloody Wedding",
+      "artist": "Vlad Tsepesh",
+      "genre": "Блэк Метал",
+      "format": "EP",
+      "year": 1995,
+      "condition": "M (5+)",
+      "price": 5100,
+      "image": "/images/bloody_wedding.jpg"
+    },
+    {
+      "id": 10,
+      "title": "The Genius Sings The Blues",
+      "artist": "Ray Charles",
+      "genre": "Блюз",
+      "format": "LP",
+      "year": 1961,
+      "condition": "EX (5)",
+      "price": 6100,
+      "image": "/images/the_genius_sings_the_blues.jpg"
+    }
+    ,
+    {
+      "id": 11,
+      "title": "Doom (Original Game Soundtrack)",
+      "artist": "Mick Gordon",
+      "genre": "Электронная",
+      "format": "2 LP",
+      "year": 2016,
+      "condition": "M (5+)",
+      "price": 6200,
+      "image": "/images/doom.jpg"
+    },
+    {
+    "id": 12,
+    "title": "The Dark Side of the Moon",
+    "artist": "Pink Floyd",
+    "genre": "Рок",
+    "format": "LP",
+    "year": 1973,
+    "condition": "VG (4)",
+    "price": 2490,
+    "image": "/images/the_dark_side_of_the_moon.jpg"
+    },
+    {
+    "id": 13,
+    "title": "Жиган-лимон",
+    "artist": "Михаил Круг",
+    "genre": "Русский Шансон",
+    "format": "LP",
+    "year": 1993,
+    "condition": "F (2)",
+    "price": 900,
+    "image": "/images/jigan_limon.jpg"
+    },
+    {
+    "id": 14,
+    "title": "Backstage Pass",
+    "artist": "Little River Band",
+    "genre": "Рок",
+    "format": "2 LP",
+    "year": 1980,
+    "condition": "EX (5)",
+    "price": 2500,
+    "image": "/images/backstage_pass.jpg"
+    },
+    {
+    "id": 15,
+    "title": "Lioness: Hidden Treasures",
+    "artist": "Amy Winehouse",
+    "genre": "Соул",
+    "format": "2 LP",
+    "year": 2011,
+    "condition": "M (5+)",
+    "price": 4250,
+    "image": "/images/lioness_hidden_treasures.jpg"
+    },
+    {
+    "id": 16,
+    "title": "Заходите К Нам На Огонёк",
+    "artist": "Александр Розенбаум",
+    "genre": "Русский Шансон",
+    "format": "2 LP",
+    "year": 2019,
+    "condition": "EX (5)",
+    "price": 6250,
+    "image": "/images/zahodite_k_nam_na_ogonek.jpg"
+    },
+    {
+    "id": 17,
+    "title": "Arise",
+    "artist": "Sepultura",
+    "genre": "Блэк Метал",
+    "format": "LP",
+    "year": 1993,
+    "condition": "VG (4)",
+    "price": 3200,
+    "image": "/images/arise.jpg"
+    }
+
+  ]
+}
